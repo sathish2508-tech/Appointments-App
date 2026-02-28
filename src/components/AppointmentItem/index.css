@@ -1,0 +1,29 @@
+/* Write your CSS here */
+.appointment-list {
+  border: 1px solid #b5b7c4;
+  padding: 15px;
+  border-radius: 10px;
+  width: 250px;
+}
+.list-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.title-itm {
+  color: #171f46;
+  font-size: 15px;
+}
+.star-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+.star-img {
+  width: 20px;
+}
+.content {
+  color: #b5b7c4;
+  font-size: 15px;
+  margin-top: 8px;
+}
